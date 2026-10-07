@@ -1,0 +1,8 @@
+- [Home](Home)
+- [Getting started](Getting-started)
+- [Installation](Installation)
+- [Commands](Commands)
+- [Configuration](Configuration)
+- [Worktree hooks](Worktree-hooks)
+- [Troubleshooting](Troubleshooting)
+- [Development](Development)
